@@ -1,6 +1,6 @@
 # WHAT THE CODE?! 2K26 — Vibe Coding Workshop Deck
 
-Interactive, zero-dependency HTML/CSS/JS keynote presentation built for **WHAT THE CODE?! 2K26** (JCET Developers Club, Big Lab, JCET — 1 December 2026).
+Interactive, zero-dependency HTML/CSS/JS keynote presentation built for **WHAT THE CODE?! 2K26** (JCET Developers Club, Lab 112, JCET — 1 December 2026).
 
 Designed with a Swiss architectural dark-carbon visual system, real-time 3D perspective wireframe motion graphics, classroom-readable typography, and hands-on teaching demonstrations covering the full journey from idea to deployed production URL.
 
